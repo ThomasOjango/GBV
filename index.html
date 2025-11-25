@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vivasafe | Stand Against GBV</title>
+    <meta
+      name="description"
+      content="Vivasafe helps women experiencing gender-based violence report safely, reach trauma support, and learn about their rights."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">
+          <a class="logo" href="#top" aria-label="Return to Vivasafe home">
+            VS
+          </a>
+          <div>
+            <p class="eyebrow">Safe. Seen. Supported.</p>
+            <h1>Vivasafe</h1>
+          </div>
+        </div>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#reporting">Report</a>
+          <a href="#support">Get Help</a>
+          <a href="#learn">Learn</a>
+          <a href="#plan">Safety Plan</a>
+          <a href="#volunteer">Volunteer</a>
+        </nav>
+        <button id="panic-btn" class="button button-ghost" type="button">
+          Quick Exit
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Confidential & survivor-centered</p>
+            <h2>No woman should face violence alone.</h2>
+            <p class="lead">
+              Vivasafe connects you with trusted authorities, trauma counselors,
+              and practical knowledge so you can act safely and confidently.
+            </p>
+            <div class="alert-box">
+              <strong>If you just experienced GBV:</strong>
+              <ul>
+                <li>Move to a safe location and call an emergency contact if possible.</li>
+                <li>Seek urgent medical attention; request a P3 or medical report before washing or changing clothes.</li>
+                <li>Document injuries, threatening messages, or witnesses while details are fresh.</li>
+                <li>Use Vivasafe to log the incident and connect with a trauma professional.</li>
+              </ul>
+            </div>
+            <div class="button-row">
+              <a class="button" href="#reporting">File a report</a>
+              <a class="button button-ghost" href="#support">Find support</a>
+            </div>
+            <ul class="trust-points">
+              <li>Encrypted summaries stored locally only</li>
+              <li>Step-by-step legal guidance</li>
+              <li>Safety resources tailored to your region</li>
+            </ul>
+          </div>
+          <div class="hero-card">
+            <p class="eyebrow">Emergency contacts</p>
+            <ul>
+              <li>
+                <span>24/7 GBV Hotline</span>
+                <a href="tel:116">Call 116</a>
+              </li>
+              <li>
+                <span>Police Gender Desk</span>
+                <a href="tel:999">Call 999</a>
+              </li>
+              <li>
+                <span>SMS Help Line</span>
+                <a href="sms:21094">Text 21094</a>
+              </li>
+              <li>
+                <span>Emergency WhatsApp</span>
+                <a href="https://wa.me/254700000000" target="_blank" rel="noopener"
+                  >Start chat</a
+                >
+              </li>
+            </ul>
+            <p class="disclaimer">
+              If you are in imminent danger, contact local emergency services
+              immediately.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="container stats-grid">
+          <article>
+            <p class="stat-number">3x</p>
+            <p>Women are three times more likely to report when guided.</p>
+          </article>
+          <article>
+            <p class="stat-number">45+</p>
+            <p>Verified shelters and crisis centers in our network.</p>
+          </article>
+          <article>
+            <p class="stat-number">60s</p>
+            <p>Average time to generate a Vivasafe case dossier.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="reporting" class="panel">
+        <div class="container panel-grid">
+          <div>
+            <p class="eyebrow">Report & document safely</p>
+            <h3>File a secure report</h3>
+            <p>
+              Capture essential details that authorities require. Your
+              information stays on your device until you choose to share it.
+            </p>
+            <form id="report-form" class="card form-card">
+              <label>
+                Incident date
+                <input type="date" name="date" required />
+              </label>
+              <label>
+                Location
+                <input type="text" name="location" placeholder="City, area" required />
+              </label>
+              <label>
+                Type of abuse
+                <select name="abuseType" required>
+                  <option value="">Select</option>
+                  <option>Physical</option>
+                  <option>Emotional/Psychological</option>
+                  <option>Economic</option>
+                  <option>Sexual</option>
+                  <option>Online harassment</option>
+                </select>
+              </label>
+              <label>
+                Describe what happened
+                <textarea name="description" rows="4" placeholder="Share facts only."></textarea>
+              </label>
+              <label>
+                Do you feel safe right now?
+                <select name="safety" required>
+                  <option value="">Select</option>
+                  <option value="unsafe">No, I am in danger</option>
+                  <option value="unsure">I am unsure</option>
+                  <option value="safe">Yes</option>
+                </select>
+              </label>
+              <label>
+                Preferred authority
+                <select name="authority" required>
+                  <option value="">Choose</option>
+                  <option value="police">Police Gender Desk</option>
+                  <option value="hotline">GBV Hotline</option>
+                  <option value="ngo">Partner NGO</option>
+                </select>
+              </label>
+              <button class="button" type="submit">Generate report</button>
+            </form>
+          </div>
+          <div>
+            <div class="card report-summary" aria-live="polite">
+              <p class="eyebrow">Report summary</p>
+              <h4>Nothing recorded yet</h4>
+              <p>Fill in the form to create a case dossier you can export.</p>
+            </div>
+            <div class="card export-card">
+              <h4>Share with authority</h4>
+              <p>Copy the summary and send via email, WhatsApp, or print safely.</p>
+              <button class="button button-ghost" id="copy-report" type="button">
+                Copy summary
+              </button>
+              <button class="button button-ghost" id="download-report" type="button">
+                Download PDF
+              </button>
+            </div>
+            <div class="card evidence-card">
+              <h4>Attach visual evidence</h4>
+              <p>
+                Upload photos or screenshots related to the incident. Files stay on
+                this device unless you decide to export them.
+              </p>
+              <label class="file-input-label" for="evidence-input">
+                <span>Add images</span>
+                <input
+                  id="evidence-input"
+                  type="file"
+                  accept="image/*"
+                  multiple
+                  aria-describedby="evidence-hint"
+                />
+              </label>
+              <p id="evidence-hint" class="hint">
+                Accepted formats: JPG, PNG, HEIC. Max 6 items recommended.
+              </p>
+              <div id="evidence-gallery" class="evidence-gallery" aria-live="polite">
+                <p>No evidence added yet.</p>
+              </div>
+              <button class="button button-ghost" id="clear-evidence" type="button">
+                Remove all evidence
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="support" class="panel alt">
+        <div class="container">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Support network</p>
+              <h3>Connect with trauma-informed care</h3>
+              <p>
+                Find counselors, shelters, legal aid, and community-based
+                organizations near you. Filter by the support you need now.
+              </p>
+            </div>
+            <div class="filters">
+              <label>
+                Focus area
+                <select id="support-filter">
+                  <option value="all">All services</option>
+                  <option value="therapy">Counseling & therapy</option>
+                  <option value="shelter">Shelter & safe housing</option>
+                  <option value="legal">Legal & advocacy</option>
+                  <option value="economic">Economic empowerment</option>
+                </select>
+              </label>
+              <button class="button button-ghost" id="services-toggle" type="button">
+                View services breakdown
+              </button>
+            </div>
+          </div>
+          <div class="card services-detail" id="services-detail" hidden>
+            <p class="eyebrow">What each service offers</p>
+            <article>
+              <h4>Counseling & therapy</h4>
+              <p>Trauma-informed sessions, group circles, tele-counseling, and referrals to psychiatrists for medication support.</p>
+            </article>
+            <article>
+              <h4>Shelter & safe housing</h4>
+              <p>Secure transport, temporary housing, childcare-friendly spaces, and accompaniment to police or court visits.</p>
+            </article>
+            <article>
+              <h4>Legal & advocacy</h4>
+              <p>Case documentation, help filing P3/OB numbers, pro-bono lawyers, and courtroom preparation.</p>
+            </article>
+            <article>
+              <h4>Economic empowerment</h4>
+              <p>Emergency stipends, micro-grants, vocational training, job placement, and business incubation.</p>
+            </article>
+          </div>
+          <div id="support-list" class="card-grid"></div>
+        </div>
+      </section>
+
+      <section id="learn" class="panel">
+        <div class="container">
+          <p class="eyebrow">Education hub</p>
+          <h3>Know your rights, recognize abuse</h3>
+          <div class="accordion" id="education-accordion"></div>
+        </div>
+      </section>
+
+      <section id="plan" class="panel alt">
+        <div class="container plan-grid">
+          <div>
+            <p class="eyebrow">Personal safety</p>
+            <h3>Build a quick safety plan</h3>
+            <ol class="safety-steps">
+              <li>Identify a trusted contact with a code word.</li>
+              <li>Keep copies of vital documents outside your home.</li>
+              <li>Pack an emergency go-bag with essentials.</li>
+              <li>Memorize hotline numbers and safe routes.</li>
+              <li>Document incidents with dates, photos, and messages.</li>
+            </ol>
+          </div>
+          <form id="plan-form" class="card form-card">
+            <label>
+              Trusted person
+              <input type="text" name="contact" placeholder="Name & phone" required />
+            </label>
+            <label>
+              Safe word
+              <input type="text" name="codeword" placeholder="Phrase or emoji" required />
+            </label>
+            <label>
+              Safe location
+              <input type="text" name="location" placeholder="Friend, shelter, etc." required />
+            </label>
+            <label>
+              Reminder note
+              <textarea name="note" rows="3" placeholder="Any other precaution?"></textarea>
+            </label>
+            <button class="button" type="submit">Save plan locally</button>
+          </form>
+          <div class="card saved-plan">
+            <p class="eyebrow">Your plan</p>
+            <div id="plan-content">
+              <p>No plan saved yet.</p>
+            </div>
+            <button class="button button-ghost" id="clear-plan" type="button">
+              Clear plan
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="volunteer" class="panel">
+        <div class="container">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Join the movement</p>
+              <h3>Volunteer to fight GBV</h3>
+              <p>
+                Your support can change lives. Join our network of volunteers
+                working to end gender-based violence through awareness, support,
+                and advocacy.
+              </p>
+            </div>
+          </div>
+          <div class="volunteer-grid">
+            <div class="card">
+              <h4>How you can help</h4>
+              <ul class="volunteer-options">
+                <li>
+                  <strong>Community outreach:</strong> Raise awareness in your
+                  neighborhood, schools, and workplaces.
+                </li>
+                <li>
+                  <strong>Counseling support:</strong> Provide emotional support
+                  and peer counseling (training provided).
+                </li>
+                <li>
+                  <strong>Legal aid:</strong> Assist with documentation, court
+                  accompaniment, and legal referrals.
+                </li>
+                <li>
+                  <strong>Fundraising:</strong> Organize events and campaigns to
+                  support shelters and services.
+                </li>
+                <li>
+                  <strong>Digital advocacy:</strong> Share resources, create
+                  content, and amplify survivor voices safely.
+                </li>
+                <li>
+                  <strong>Shelter support:</strong> Help with daily operations,
+                  childcare, and skills training at safe houses.
+                </li>
+              </ul>
+            </div>
+            <form id="volunteer-form" class="card form-card">
+              <h4>Join our campaign</h4>
+              <label>
+                Full name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Email address
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="your.email@example.com"
+                  required
+                />
+              </label>
+              <label>
+                Phone number
+                <input
+                  type="tel"
+                  name="phone"
+                  placeholder="0700 000 000"
+                  required
+                />
+              </label>
+              <label>
+                Location
+                <input
+                  type="text"
+                  name="location"
+                  placeholder="City, area"
+                  required
+                />
+              </label>
+              <label>
+                Area of interest
+                <select name="interest" required>
+                  <option value="">Select an area</option>
+                  <option value="outreach">Community outreach</option>
+                  <option value="counseling">Counseling support</option>
+                  <option value="legal">Legal aid</option>
+                  <option value="fundraising">Fundraising</option>
+                  <option value="digital">Digital advocacy</option>
+                  <option value="shelter">Shelter support</option>
+                  <option value="other">Other</option>
+                </select>
+              </label>
+              <label>
+                Availability
+                <select name="availability" required>
+                  <option value="">Select</option>
+                  <option value="weekends">Weekends only</option>
+                  <option value="weekdays">Weekdays only</option>
+                  <option value="flexible">Flexible schedule</option>
+                  <option value="evenings">Evenings</option>
+                </select>
+              </label>
+              <label>
+                Why do you want to volunteer?
+                <textarea
+                  name="motivation"
+                  rows="3"
+                  placeholder="Share what drives you to fight GBV..."
+                ></textarea>
+              </label>
+              <button class="button" type="submit">Submit volunteer form</button>
+              <p class="form-note">
+                Your information will be stored locally. We'll contact you to
+                discuss next steps.
+              </p>
+            </form>
+            <div class="card volunteer-confirmation" id="volunteer-confirmation">
+              <p class="eyebrow">Thank you</p>
+              <h4>Your application is saved</h4>
+              <div id="volunteer-summary"></div>
+              <button
+                class="button button-ghost"
+                id="clear-volunteer"
+                type="button"
+              >
+                Submit another form
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="eyebrow">Vivasafe</p>
+          <p>
+            Survivor-first platform offering confidential reporting, crisis
+            support, and GBV education.
+          </p>
+        </div>
+        <div>
+          <p class="eyebrow">Emergency</p>
+          <ul>
+            <li><a href="tel:116">GBV Hotline 116</a></li>
+            <li><a href="tel:999">Police 999</a></li>
+            <li><a href="sms:21094">SMS 21094</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Resources</p>
+          <ul>
+            <li><a href="#support">Therapy & Shelters</a></li>
+            <li><a href="#learn">Know your rights</a></li>
+            <li><a href="#plan">Safety planning</a></li>
+            <li><a href="#volunteer">Join as volunteer</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-note">
+        Data stays on your device unless you explicitly share it.
+      </p>
+    </footer>
+
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
+
